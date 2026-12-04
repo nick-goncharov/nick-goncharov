@@ -31,4 +31,4 @@ AI-инструменты в ежедневных процессах (автом
 
 ## Контакты
 
-Email: [diamonds.open@gmail.com](mailto:diamonds.open@gmail.com)
+Email: [mikograd@gmail.com](mailto:mikograd@gmail.com)
