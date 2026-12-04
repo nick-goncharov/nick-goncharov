@@ -4,6 +4,9 @@
 маркетплейсы, AI-инструменты, видеоплатформы. Веду проект целиком:
 требования → концепция и roadmap → бюджет → команда → запуск → рост.
 
+> **Профиль на английском (EN):** [github.com/nick-goncharov/about-me](https://github.com/nick-goncharov/about-me)
+> — опыт, ключевые кейсы, навыки и контакты одним README.
+
 ## Ключевые кейсы
 
 - **[sugtorg.online](https://github.com/nick-goncharov/sugtorg.online)** — B2B-платформа оптовых цен на сжиженный газ (СУГ):
@@ -31,4 +34,6 @@ AI-инструменты в ежедневных процессах (автом
 
 ## Контакты
 
-Email: [mikograd@gmail.com](mailto:mikograd@gmail.com)
+Email: [diamonds.open@gmail.com](mailto:diamonds.open@gmail.com)
+
+Профиль на английском: [github.com/nick-goncharov/about-me](https://github.com/nick-goncharov/about-me)
