@@ -25,9 +25,3 @@ English profile: [github.com/nick-goncharov/about-me](https://github.com/nick-go
 | [brokant-auction](https://github.com/nick-goncharov/brokant-auction) | Сайт аукционного дома антиквариата: SQLite вне веб-корня, админка лотов, демо-контент из коробки |
 | [market-guide](https://github.com/nick-goncharov/market-guide) | Гайды по маркетплейсам (Ozon / Wildberries / Яндекс Маркет) на самописном PHP-движке: JSON вместо БД, cron-бот новостей, статьи через LLM |
 | [charity-fund](https://github.com/nick-goncharov/charity-fund) | Сайт благотворительного фонда, собранный за выходные: приём вещей в Пушкине, помощь детям и студентам |
-
-## Контакты
-
-Email: [diamonds.open@gmail.com](mailto:diamonds.open@gmail.com)
-
-*(Email — предпочтительный контакт; телефон и мессенджеры — по запросу.)*
